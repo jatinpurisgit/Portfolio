@@ -27,4 +27,4 @@ Strengthening programming fundamentals
 Learning new concepts and technologies
 Improving code structure, documentation, and version control practices
 
-# This GitHub is a living workspace documenting my growth as a developer.
+ This GitHub is a living workspace documenting my growth as a developer.
