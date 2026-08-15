@@ -9,7 +9,7 @@ I work across low-level and high-level technologies, focusing on learning by bui
 
 Core Programming: C, C++, Python (strong focus on fundamentals)
 Web Development: HTML , CSS (currently expanding toward full-stack basics)
-Upcoming: Data Science and deeper system-level concepts
+Upcoming: Full stack development
 
 # 📂 Projects
 
